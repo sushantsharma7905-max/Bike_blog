@@ -1,0 +1,67 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 50px;
+  background: #111;
+  color: white;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.navbar-brand {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar-brand h2 {
+  color: white;
+  margin: 0;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.navbar li a:hover {
+  color: orange;
+}
+
+.navbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-username {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.navbar-btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  background: orange;
+  color: #111;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar-btn-outline {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}

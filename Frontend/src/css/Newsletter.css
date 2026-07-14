@@ -1,0 +1,12 @@
+.newsletter {
+  padding: 60px;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.newsletter input {
+  padding: 12px;
+  width: 300px;
+  margin: 20px;
+}

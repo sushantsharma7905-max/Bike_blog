@@ -1,0 +1,38 @@
+.featured {
+  padding: 60px;
+  text-align: center;
+}
+
+.bike-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.bike-card {
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.bike-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.bike-card h3 {
+  padding: 10px;
+}
+
+.bike-card p {
+  padding: 0 15px;
+}
+
+.bike-card button {
+  margin: 15px;
+  padding: 10px 20px;
+  background: orange;
+  border: none;
+}
